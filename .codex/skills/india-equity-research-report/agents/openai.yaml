@@ -1,0 +1,4 @@
+interface:
+  display_name: "India Equity Research Report"
+  short_description: "India stock research with strict sourced-data rules"
+  default_prompt: "Use $india-equity-research-report to produce a sourced investment-grade assessment of a public Indian company from only the company name or ticker."
