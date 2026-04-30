@@ -1,5 +1,7 @@
 # Stock Research AI Agents
 
+> **Disclaimer:** This repository is entirely vibe-coded with Codex and Gemini CLI, with sloppy code-reviews at best.
+
 ## Overview
 This repository contains a comprehensive suite of specialized AI agent "skills" and configurations designed for advanced financial analysis, equity research, and valuation of Indian stock markets. It is tailored to be used seamlessly with AI CLI assistants such as Gemini CLI, Claude Code, and other compatible platforms.
 
@@ -16,6 +18,32 @@ The repository defines several specialized skills (located in `.gemini/skills/` 
 * **Investment Committee Memos (`investment-committee-memo`)**: Generates deal memos, IC deck outlines, and sponsor-style investment recommendations.
 * **Debt Capacity Analysis (`debt-capacity-analysis`)**: Builds credit memos, leverage capacity recommendations, refinancing reviews, and covenant-style debt sizing analyses.
 * **Investment Analysis Orchestrator (`investment-analysis-orchestrator`)**: Consolidates multi-skill financial analysis (valuation, comps, credit, forecasting) into a single synthesized investment verdict.
+
+## Required MCP Servers
+To fully utilize the capabilities of these AI agents (fetching live market data, executing trades, getting holdings, etc.), you must configure the following Model Context Protocol (MCP) servers with your AI CLI:
+
+1. **Groww MCP (`growwmcp`)**: Provides fundamental data, live option chain analysis, historical charts, technical indicators, and portfolio holdings for Indian stocks via the Groww platform.
+2. **Kite MCP (`kite`)**: Provides live market data, historical OHLC data, and order execution capabilities via the Zerodha Kite API.
+
+### Steps to Add MCPs
+Depending on your AI CLI (e.g., Gemini CLI, Claude Code), you need to add these servers to your MCP configuration file.
+
+For **Gemini CLI** (typically in `~/.gemini/mcp.json`):
+```json
+{
+  "mcpServers": {
+    "growwmcp": {
+      "command": "npx",
+      "args": ["-y", "growwmcp"]
+    },
+    "kite": {
+      "command": "npx",
+      "args": ["-y", "kitemcp"]
+    }
+  }
+}
+```
+*(Note: Replace the command/args with the actual paths or execution commands for your specific MCP server installations. Ensure you have the respective packages installed and configured with your credentials/API keys.)*
 
 ## Project Structure
 * `AGENTS.md`: The core reference guide for AI agents, detailing sector-specific valuation ratios for Indian fundamental analysis and repository operational rules.
