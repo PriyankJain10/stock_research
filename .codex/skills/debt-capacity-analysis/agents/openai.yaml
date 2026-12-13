@@ -1,4 +1,0 @@
-interface:
-  display_name: "Debt Capacity Analysis"
-  short_description: "Debt capacity memo from just a company name"
-  default_prompt: "Use $debt-capacity-analysis to build a public-company debt capacity analysis from a company name only."

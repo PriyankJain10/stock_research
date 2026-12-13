@@ -1,4 +1,0 @@
-interface:
-  display_name: "India Competitive Landscape"
-  short_description: "Sourced Indian peer comparison tables"
-  default_prompt: "Use $india-competitive-landscape to compare specified Indian listed companies with sourced metrics, risk ranking, and strategic conclusions."

@@ -8,7 +8,7 @@ This repository contains a comprehensive suite of specialized AI agent "skills" 
 The project empowers AI agents to perform expert-level financial workflows, ranging from deep-dive fundamental analysis to generating investment committee memos, by providing them with strict, sector-specific frameworks and guidelines.
 
 ## Core Capabilities (Skills)
-The repository defines several specialized skills (located in `.gemini/skills/` and `.codex/skills/`) that AI agents can utilize:
+The repository defines several specialized skills (located in `.agents/skills/`) that AI agents can utilize:
 
 * **Stock Valuation (India) (`stock-valuation-india`)**: Performs fundamental analysis using sector-specific valuation metrics (e.g., P/B and ROE for Banks, EV/EBITDA for IT Services, EV/tonne for Cement). It balances quantitative metrics with qualitative factors for 30+ sectors.
 * **DCF Valuation (`dcf-valuation`)**: Builds discounted cash flow valuations, pitch-book valuation pages, and bull/base/bear scenarios.
@@ -46,20 +46,7 @@ For **Gemini CLI** (typically in `~/.gemini/mcp.json`):
 *(Note: Replace the command/args with the actual paths or execution commands for your specific MCP server installations. Ensure you have the respective packages installed and configured with your credentials/API keys.)*
 
 ## Project Structure
-* `AGENTS.md`: The core reference guide for AI agents, detailing sector-specific valuation ratios for Indian fundamental analysis and repository operational rules.
-* `.gemini/skills/` & `.codex/skills/`: Contain the `SKILL.md` files and configurations that define the behavior and rules for each financial skill.
-* `holdings/`: Directory for tracking portfolio positions or specific stock data.
-* `reports/`: Directory for storing generated research reports, memos, and analyses.
-* `tasks/`: Directory for file-based task management and planning.
-
-## Workflow & Issue Tracking
-This project uses **[Beads](https://github.com/steveyegge/beads) (`bd`)** for AI-native, branch-aware issue tracking directly within the repository (stored via Dolt).
-
-### Essential Beads Commands:
-* `bd prime`: View full workflow context and commands.
-* `bd ready`: Find available work and issues.
-* `bd show <id>`: View details of a specific issue.
-* `bd update <id> --claim`: Claim an issue to work on.
-* `bd close <id>`: Mark an issue as complete.
-
-*Note: Work in this repository is not considered complete until all quality gates pass and changes are successfully pushed to the remote repository (`bd dolt push` and `git push`).*
+* `AGENTS.md`: Workspace rules for AI agents — skill index, MCP tool guidance, output conventions, and analysis standards.
+* `.agents/skills/`: All skill `SKILL.md` files and reference materials.
+* `holdings/`: Directory for portfolio positions and stock data.
+* `reports/`: Directory for generated research reports and memos.

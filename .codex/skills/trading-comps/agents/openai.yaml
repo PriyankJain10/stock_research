@@ -1,4 +1,0 @@
-interface:
-  display_name: "Trading Comps"
-  short_description: "Public-company comps from just a company name"
-  default_prompt: "Use $trading-comps to build a public-company trading comps analysis from a company name only."

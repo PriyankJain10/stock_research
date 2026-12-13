@@ -1,7 +1,0 @@
-{
-  "database": "dolt",
-  "backend": "dolt",
-  "dolt_mode": "server",
-  "dolt_database": "stock_research",
-  "project_id": "47f851a0-89c3-46f3-9e40-9cc944fa3cc9"
-}
