@@ -1,6 +1,6 @@
 # Stock Research AI Agents
 
-> **Disclaimer:** This repository is entirely vibe-coded with Codex and Gemini CLI, with sloppy code-reviews at best.
+> **Disclaimer:** This repository is entirely vibe-coded, with sloppy code-reviews at best.
 
 ## Overview
 This repository contains a comprehensive suite of specialized AI agent "skills" and configurations designed for advanced financial analysis, equity research, and valuation of Indian stock markets. It is tailored to be used seamlessly with AI CLI assistants such as Gemini CLI, Claude Code, and other compatible platforms.
