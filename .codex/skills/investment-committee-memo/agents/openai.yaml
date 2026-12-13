@@ -1,4 +1,0 @@
-interface:
-  display_name: "Investment Committee Memo"
-  short_description: "IC memo from just a deal or company name"
-  default_prompt: "Use $investment-committee-memo to build a public-company investment committee memo from a deal or company name only."

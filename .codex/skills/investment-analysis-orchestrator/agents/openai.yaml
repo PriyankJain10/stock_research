@@ -1,4 +1,0 @@
-interface:
-  display_name: "Investment Analysis Orchestrator"
-  short_description: "Selects finance skills and synthesizes verdicts"
-  default_prompt: "Use $investment-analysis-orchestrator to choose the right finance analysis skills for a public company, run them via subagents, and synthesize a consolidated verdict."

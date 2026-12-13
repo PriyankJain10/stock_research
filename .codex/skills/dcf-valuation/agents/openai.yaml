@@ -1,4 +1,0 @@
-interface:
-  display_name: "DCF Valuation"
-  short_description: "Build a full DCF from just a company name"
-  default_prompt: "Use $dcf-valuation to build a full DCF valuation from a company name only, using the latest available financial and market data."
